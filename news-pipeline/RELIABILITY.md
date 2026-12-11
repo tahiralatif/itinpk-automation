@@ -43,9 +43,9 @@ Automated news pipeline that fetches articles, rewrites via AI, and publishes to
 
 | Service | Key | Free Tier | Expiration |
 |---------|-----|-----------|------------|
-| Groq | gsk_exsL... | 200K TPD | Never (free) |
-| OpenRouter | sk-or-v1-... | Varies by model | Never (free) |
-| NewsAPI | 647b9bc... | 100 req/day | Never (free) |
+| Groq | (set in environment) | 200K TPD | Never (free) |
+| OpenRouter | (set in environment) | Varies by model | Never (free) |
+| NewsAPI | (set in environment) | 100 req/day | Never (free) |
 | YouTube | AIzaSyB... | 100 searches/day | Never (free) |
 
 ## Monitoring Commands
